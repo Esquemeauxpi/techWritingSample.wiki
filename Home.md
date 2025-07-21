@@ -12,6 +12,10 @@ Here's some text friends.
 
 #### Heading 4
 
+![Charlie and Ziggy Piggy. ](https://github.com/Esquemeauxpi/techWritingSample/blob/main/theBoys.png?raw=true)
+
 #### Heading 5
 
 Welcome to the techWritingSample wiki!
+
+[adaam@duck.com](mailto:adaam@duck.com)
