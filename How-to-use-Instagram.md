@@ -85,4 +85,4 @@ Here are some common issues you may encounter on Instagram:
 * **Account hacked**: Tap "Help" on the login screen to report a hacked account.
 * **Post not showing up**: Check that your post is not violating Instagram's community guidelines, and try re-posting it.
 
-We hope this guide helps you get started with Instagram! If you have any further questions, feel free to ask.
+I hope this guide helps you get started with Instagram! If you have any further questions, feel free to message me - 
