@@ -1,0 +1,1 @@
+https://app.swaggerhub.com/apis/itsjustme-b9c/meTestingSwagger/1.0.0
